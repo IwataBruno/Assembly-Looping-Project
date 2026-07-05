@@ -20,7 +20,7 @@
         inc eax          ;increment the address in EAX by one byte (if the zero flagged has NOT been set)
         jmp nextchar     ;jump to the point in the code labeled 'nextchar'
 
-    finished
+    finished:
         sub eax, ebx     ;subtract the address in EBX from the address in EAX
                          ;remember both registers started pointing to the same address (see line 15)
                          ;but EAX has been incremented one byte for each character in the message string
